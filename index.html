@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/logo.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stitchlets ♡ Handcrafted Headbands</title>
+
+    <!-- CLASSY CUTE FONTS – like a luxury brand -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              garamond: ['"Cormorant Garamond"', 'serif'],
+              handwriting: ['"Dancing Script"', 'cursive'],
+            },
+            colors: {
+              cream: '#FAF7F2',
+              rose: { 100: '#FADADD', 200: '#F8C8DC', 300: '#F4A7C2', 800: '#C44A6E' }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { font-family: 'Cormorant Garamond', serif; }
+      h1, h2, h3 { font-family: 'Playfair Display', serif; }
+      .font-handwriting { font-family: 'Dancing Script', cursive; }
+    </style>
+  </head>
+  <body class="bg-cream text-gray-800">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
